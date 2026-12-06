@@ -1,2 +1,2 @@
-# hausa-radio-data
-Hausa Radio
+# Hausa Radio data V3
+Upload archive contents to GitHub. Fetch manifest.json and listed relative paths over HTTPS. Keep IDs stable; increment data_version after changes. Cache last valid catalog. Logo candidate files are not station feeds. All streams are unverified. Only live and recorded audio entries are supported; no broadcaster webpage navigation. Enable seeking only when supported. Restrict HTTP exceptions to necessary domains; prefer verified HTTPS. DW and Vision FM token-free endpoints are candidates. VOA archive dates must be updated with URLs. Confirm content and logo permissions. Review review.txt before production.

@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "manifest_path": "manifest.json",
+  "ads_path": "ads.json",
+  "refresh_interval_seconds": 3600
+}

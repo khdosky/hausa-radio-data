@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "data_version": 3,
+  "files": [
+    {
+      "state": "abuja",
+      "path": "stations/abuja.json",
+      "count": 31
+    },
+    {
+      "state": "adamawa",
+      "path": "stations/adamawa.json",
+      "count": 6
+    },
+    {
+      "state": "akwa-ibom",
+      "path": "stations/akwa-ibom.json",
+      "count": 4
+    },
+    {
+      "state": "anambra",
+      "path": "stations/anambra.json",
+      "count": 9
+    },
+    {
+      "state": "bauchi",
+      "path": "stations/bauchi.json",
+      "count": 7
+    },
+    {
+      "state": "bayelsa",
+      "path": "stations/bayelsa.json",
+      "count": 5
+    },
+    {
+      "state": "benue",
+      "path": "stations/benue.json",
+      "count": 3
+    },
+    {
+      "state": "borno",
+      "path": "stations/borno.json",
+      "count": 4
+    },
+    {
+      "state": "cross-river",
+      "path": "stations/cross-river.json",
+      "count": 5
+    },
+    {
+      "state": "delta",
+      "path": "stations/delta.json",
+      "count": 3
+    },
+    {
+      "state": "ebonyi",
+      "path": "stations/ebonyi.json",
+      "count": 4
+    },
+    {
+      "state": "edo",
+      "path": "stations/edo.json",
+      "count": 6
+    },
+    {
+      "state": "ekiti",
+      "path": "stations/ekiti.json",
+      "count": 4
+    },
+    {
+      "state": "enugu",
+      "path": "stations/enugu.json",
+      "count": 3
+    },
+    {
+      "state": "gombe",
+      "path": "stations/gombe.json",
+      "count": 6
+    },
+    {
+      "state": "imo",
+      "path": "stations/imo.json",
+      "count": 11
+    },
+    {
+      "state": "jigawa",
+      "path": "stations/jigawa.json",
+      "count": 3
+    },
+    {
+      "state": "kaduna",
+      "path": "stations/kaduna.json",
+      "count": 5
+    },
+    {
+      "state": "kano",
+      "path": "stations/kano.json",
+      "count": 19
+    },
+    {
+      "state": "katsina",
+      "path": "stations/katsina.json",
+      "count": 4
+    },
+    {
+      "state": "kebbi",
+      "path": "stations/kebbi.json",
+      "count": 3
+    },
+    {
+      "state": "kogi",
+      "path": "stations/kogi.json",
+      "count": 3
+    },
+    {
+      "state": "kwara",
+      "path": "stations/kwara.json",
+      "count": 5
+    },
+    {
+      "state": "lagos",
+      "path": "stations/lagos.json",
+      "count": 68
+    },
+    {
+      "state": "nasarawa",
+      "path": "stations/nasarawa.json",
+      "count": 3
+    },
+    {
+      "state": "niger",
+      "path": "stations/niger.json",
+      "count": 3
+    },
+    {
+      "state": "ogun",
+      "path": "stations/ogun.json",
+      "count": 14
+    },
+    {
+      "state": "ondo",
+      "path": "stations/ondo.json",
+      "count": 5
+    },
+    {
+      "state": "osun",
+      "path": "stations/osun.json",
+      "count": 18
+    },
+    {
+      "state": "oyo",
+      "path": "stations/oyo.json",
+      "count": 43
+    },
+    {
+      "state": "plateau",
+      "path": "stations/plateau.json",
+      "count": 5
+    },
+    {
+      "state": "rivers",
+      "path": "stations/rivers.json",
+      "count": 7
+    },
+    {
+      "state": "sokoto",
+      "path": "stations/sokoto.json",
+      "count": 4
+    },
+    {
+      "state": "taraba",
+      "path": "stations/taraba.json",
+      "count": 4
+    },
+    {
+      "state": "yobe",
+      "path": "stations/yobe.json",
+      "count": 4
+    },
+    {
+      "state": "zamfara",
+      "path": "stations/zamfara.json",
+      "count": 5
+    },
+    {
+      "state": "international",
+      "path": "stations/international.json",
+      "count": 23
+    }
+  ]
+}

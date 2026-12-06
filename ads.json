@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "ads_enabled": false,
+  "banner_enabled": false,
+  "native_enabled": false,
+  "interstitial_enabled": false,
+  "app_open_enabled": false,
+  "interstitial_interval_seconds": 300,
+  "banner_ad_unit_id": "",
+  "native_ad_unit_id": "",
+  "interstitial_ad_unit_id": "",
+  "app_open_ad_unit_id": ""
+}

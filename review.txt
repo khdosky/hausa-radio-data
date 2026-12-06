@@ -1,0 +1,26 @@
+Streams not network tested. Logo URLs retained separately; matching not assumed. State labels are source groupings, not verified locations. IDs must remain unchanged when URLs are edited. International file populated.
+oyo: Wellsradio 89.3: assumed HTTPS for missing scheme
+oyo: Super power: review stream type or transport: http://link.zeno.fm:80/khredocc5dhvv
+oyo: Solution fm: review stream type or transport: http://95.211.178.215:8016/stream
+abuja: Koode Abj: review stream type or transport: http://hydra.shoutca.st:8151/;
+abuja: Antenna Abj: review stream type or transport: https://tinyurl.com/AntennaWebAbuja
+abuja: Fineradioco: review stream type or transport: https://fineradio.co/wp-content/uploads/2024/11/peenjas-spyers.mp3
+lagos: Sleek fm: review stream type or transport: http://198.178.123.17:7654/stream/1/;
+lagos: Hallmark: review stream type or transport: http://51.255.235.165/proxy/hallmarkradio?mp=/stream
+ogun: Domi fm: review stream type or transport: http://radio.shoutcastmedia.net:8302/;
+ondo: Adaba FM: review stream type or transport: http://149.56.234.138:8008/live
+ondo: Wosem fm: review stream type or transport: http://radio.ifastekpanel.com:1250/stream
+osun: hope 91.3: review stream type or transport: http://radio.ifastekpanel.com:1400/stream
+oyo: Wellsradio 89.3: assumed HTTPS for missing scheme
+plateau: Jay 101.9: review stream type or transport: http://live2.rcast.net:8970/;stream.nsv
+plateau: rhythm fm: review stream type or transport: http://origin.atunwadigital.streamguys1.com/rhythmfmjos
+bauchi: BRC Radio: review stream type or transport: https://tinyurl.com/mr36pvc8
+cross-river: Fad fm 93.1: review stream type or transport: http://109.74.199.58:8030/stream.m3u
+delta: Crown fm: review stream type or transport: http://streaming.broadcastradio.com:10530/crownfmwarri
+delta: SOAR Delta: review stream type or transport: http://46.28.49.164:7096/live
+katsina: Katsina rdio: review stream type or transport: http://cast4.my-control-panel.com:7258/live
+kebbi: FineRadioCo: review stream type or transport: https://fineradio.co/wp-content/uploads/2024/11/peenjas-spyers.mp3
+kogi: Jatto 102.7: review stream type or transport: http://procyon.shoutca.st:8158/;stream.nsv
+V2: Added 14 audio candidates. V3 removed the webpage and added nine audio candidates. No network playback tests performed. BBC programme names inferred from filenames where needed. DW paths normalized; DW live token removed using standard Zeno endpoint candidate. RFI escaped slashes normalized.
+
+V3: Vision FM token-free candidate with supplied URL as backup; VOA recordings are fixed archives from 2024/2025. No network playback tests performed.
