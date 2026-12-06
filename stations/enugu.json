@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "state": "enugu",
+  "stations": [
+    {
+      "id": "enugu_go_uni_106_9_e8a75b40",
+      "name": "GO UNI 106.9",
+      "country_code": "NG",
+      "state": "enugu",
+      "type": "live",
+      "stream_url": "https://radio.sternhost.com:8300/radio.mp3",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "enugu_solid_fm_5ff10f17",
+      "name": "Solid fm",
+      "country_code": "NG",
+      "state": "enugu",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/3tmklfcrwlyvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "enugu_family_b47bcb50",
+      "name": "Family ❤",
+      "country_code": "NG",
+      "state": "enugu",
+      "type": "live",
+      "stream_url": "https://stream13.shoutcastsolutions.com/proxy/enugulovefm?mp=/stream.mp3",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

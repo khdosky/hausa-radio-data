@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "state": "ekiti",
+  "stations": [
+    {
+      "id": "ekiti_fresh_106_9_50fca51c",
+      "name": "Fresh 106.9",
+      "country_code": "NG",
+      "state": "ekiti",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/4qmtcx9an0quv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "ekiti_adamimogo_b041c646",
+      "name": "Adamimogo",
+      "country_code": "NG",
+      "state": "ekiti",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/yvzecrxk1imvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "ekiti_christ_emisrs_0f2a6697",
+      "name": "Christ Emisrs",
+      "country_code": "NG",
+      "state": "ekiti",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/ewe5guf3trhvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "ekiti_omo_edema_825c4cf3",
+      "name": "Omo Edema",
+      "country_code": "NG",
+      "state": "ekiti",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/10vfzquyff5vv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

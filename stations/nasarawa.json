@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "state": "nasarawa",
+  "stations": [
+    {
+      "id": "nasarawa_option_92_3_6b1b123b",
+      "name": "Option 92.3",
+      "country_code": "NG",
+      "state": "nasarawa",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/iprdwqypkxyuv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "nasarawa_sunnah_fm_2c3545cc",
+      "name": "Sunnah fm",
+      "country_code": "NG",
+      "state": "nasarawa",
+      "type": "live",
+      "stream_url": "https://sunnaradio.radioca.st/stream",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "nasarawa_eagle_radio_e972de86",
+      "name": "Eagle Radio",
+      "country_code": "NG",
+      "state": "nasarawa",
+      "type": "live",
+      "stream_url": "https://usa14.fastcast4u.com/proxy/eaglefmbau?mp=/1",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

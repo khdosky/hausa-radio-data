@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "state": "ondo",
+  "stations": [
+    {
+      "id": "ondo_adaba_fm_e19b5d25",
+      "name": "Adaba FM",
+      "country_code": "NG",
+      "state": "ondo",
+      "type": "live",
+      "stream_url": "http://149.56.234.138:8008/live",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "ondo_crest_87_7_f2adbf27",
+      "name": "Crest 87.7",
+      "country_code": "NG",
+      "state": "ondo",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/9cgtkwg3teruv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "ondo_wosem_fm_50d226f6",
+      "name": "Wosem fm",
+      "country_code": "NG",
+      "state": "ondo",
+      "type": "live",
+      "stream_url": "http://radio.ifastekpanel.com:1250/stream",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "ondo_bmc_fm_c0ad4f57",
+      "name": "BMC Fm",
+      "country_code": "NG",
+      "state": "ondo",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/nbryaaxbdm0uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "ondo_unimed_fm_c896094e",
+      "name": "UNIMED Fm",
+      "country_code": "NG",
+      "state": "ondo",
+      "type": "live",
+      "stream_url": "https://unimedradio.radioca.st/;stream.nsv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

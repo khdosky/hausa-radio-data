@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "state": "kebbi",
+  "stations": [
+    {
+      "id": "kebbi_vision_fm_700847c9",
+      "name": "Vision fm",
+      "country_code": "NG",
+      "state": "kebbi",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/92mxpb1akhruv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "kebbi_ncbn_ff0887dc",
+      "name": "NCBN",
+      "country_code": "NG",
+      "state": "kebbi",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/1zur4ycs6x8uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "kebbi_fineradioco_0551b191",
+      "name": "FineRadioCo",
+      "country_code": "NG",
+      "state": "kebbi",
+      "type": "live",
+      "stream_url": "https://fineradio.co/wp-content/uploads/2024/11/peenjas-spyers.mp3",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

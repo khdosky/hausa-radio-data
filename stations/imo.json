@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "state": "imo",
+  "stations": [
+    {
+      "id": "imo_bizzibodi_bdd060cf",
+      "name": "Bizzibodi",
+      "country_code": "NG",
+      "state": "imo",
+      "type": "live",
+      "stream_url": "https://ec1.everestcast.host:4725/stream",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "imo_radio_east_b2ec7fc9",
+      "name": "Radio East",
+      "country_code": "NG",
+      "state": "imo",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/7f4w4us5wp8uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "imo_alaafins_7a741f0d",
+      "name": "Alaafins",
+      "country_code": "NG",
+      "state": "imo",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/vts7tvdz7k0uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "imo_glitz_fm_0614d45d",
+      "name": "Glitz fm",
+      "country_code": "NG",
+      "state": "imo",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/us6pkopr80btv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "imo_redlight_fm_e82a1b1e",
+      "name": "Redlight fm",
+      "country_code": "NG",
+      "state": "imo",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/07ux8e8edd0uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "imo_soul_winners_60d996ef",
+      "name": "Soul Winners",
+      "country_code": "NG",
+      "state": "imo",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/x0pd24u9kg0uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "imo_soundbite_257f169d",
+      "name": "Soundbite",
+      "country_code": "NG",
+      "state": "imo",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/iwowcofu7eduv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "imo_boss_fm_34b0e47c",
+      "name": "Boss fm",
+      "country_code": "NG",
+      "state": "imo",
+      "type": "live",
+      "stream_url": "https://ec1.everestcast.host:4795/stream",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "imo_atlantis_eb8bfe7b",
+      "name": "Atlantis",
+      "country_code": "NG",
+      "state": "imo",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/vg5hm1ovrvztv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "imo_great_fire_23b4606c",
+      "name": "Great Fire",
+      "country_code": "NG",
+      "state": "imo",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/echkj1dwdb2tv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "imo_truth_gen_8cb7dfdf",
+      "name": "Truth Gen",
+      "country_code": "NG",
+      "state": "imo",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/2fw0kzw2ynhvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "state": "cross-river",
+  "stations": [
+    {
+      "id": "cross-river_crbc_radio_367526a9",
+      "name": "CRBC radio",
+      "country_code": "NG",
+      "state": "cross-river",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/ojhbvum7xcdvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "cross-river_freesmoke_fm_43dbecc2",
+      "name": "FreeSmoke fm",
+      "country_code": "NG",
+      "state": "cross-river",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/0n1539mmpm0uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "cross-river_firstcome_fm_d57d54f0",
+      "name": "Firstcome fm",
+      "country_code": "NG",
+      "state": "cross-river",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/jkgorenz1flvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "cross-river_fad_fm_93_1_58309c47",
+      "name": "Fad fm 93.1",
+      "country_code": "NG",
+      "state": "cross-river",
+      "type": "live",
+      "stream_url": "http://109.74.199.58:8030/stream.m3u",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "cross-river_klickable_fm_80093f5a",
+      "name": "Klickable fm",
+      "country_code": "NG",
+      "state": "cross-river",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/ck08syfqqbfvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "state": "niger",
+  "stations": [
+    {
+      "id": "niger_badeggi_fm_272f32f2",
+      "name": "Badeggi fm",
+      "country_code": "NG",
+      "state": "niger",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/q38pma9k9hhvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "niger_prestige_fm_76cabac4",
+      "name": "Prestige fm",
+      "country_code": "NG",
+      "state": "niger",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/b5pb8dnu6whvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "niger_ultimate_fm_f9d4d872",
+      "name": "Ultimate Fm",
+      "country_code": "NG",
+      "state": "niger",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/rq8n9h34g18uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

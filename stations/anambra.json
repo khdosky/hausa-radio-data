@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "state": "anambra",
+  "stations": [
+    {
+      "id": "anambra_upfull_fm_b4f6d7cf",
+      "name": "Upfull Fm",
+      "country_code": "NG",
+      "state": "anambra",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/q6n96gfy398uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "anambra_odenigbo_99_1_8b9de0d3",
+      "name": "Odenigbo 99.1",
+      "country_code": "NG",
+      "state": "anambra",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/rx197cbviawvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "anambra_crown_fm_97_1_1d180b2e",
+      "name": "Crown fm 97.1",
+      "country_code": "NG",
+      "state": "anambra",
+      "type": "live",
+      "stream_url": "https://stream-172.zeno.fm/p7mftwa2tm0uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "anambra_gospel_fm_24fd58ea",
+      "name": "Gospel fm",
+      "country_code": "NG",
+      "state": "anambra",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/1b08xqds44zuv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "anambra_city_89_7_fm_2c89897c",
+      "name": "City 89.7 fm",
+      "country_code": "NG",
+      "state": "anambra",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/1rtopmpcmdqvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "anambra_ogene_fm_101c2886",
+      "name": "Ogene fm",
+      "country_code": "NG",
+      "state": "anambra",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/50rvg02afc9uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "anambra_uniojukwu_106_1_ea16689d",
+      "name": "Uniojukwu 106.1",
+      "country_code": "NG",
+      "state": "anambra",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/pzhpdbvn54zuv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "anambra_choice_97_1_a13c9acc",
+      "name": "Choice 97.1",
+      "country_code": "NG",
+      "state": "anambra",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/k7yqxpjgotctv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "anambra_sfi_radio_a60bb5ce",
+      "name": "SFI Radio",
+      "country_code": "NG",
+      "state": "anambra",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/zxw3uqg4usruv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

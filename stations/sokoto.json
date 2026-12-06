@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "state": "sokoto",
+  "stations": [
+    {
+      "id": "sokoto_caliphate_skto_33373a66",
+      "name": "Caliphate skto",
+      "country_code": "NG",
+      "state": "sokoto",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/bnq5dg3eqchvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "sokoto_jikan_babi_3bc33116",
+      "name": "Jikan babi",
+      "country_code": "NG",
+      "state": "sokoto",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/b6karau00f9uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "sokoto_vision_fm_eecb8ca6",
+      "name": "Vision fm",
+      "country_code": "NG",
+      "state": "sokoto",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/8w0crta2fnruv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "sokoto_rima_fm_e967562b",
+      "name": "Rima Fm",
+      "country_code": "NG",
+      "state": "sokoto",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/3pzqppwtzwzuv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "state": "katsina",
+  "stations": [
+    {
+      "id": "katsina_katsina_rdio_391c2995",
+      "name": "Katsina rdio",
+      "country_code": "NG",
+      "state": "katsina",
+      "type": "live",
+      "stream_url": "http://cast4.my-control-panel.com:7258/live",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "katsina_royal_hausa_5981fb9e",
+      "name": "Royal Hausa",
+      "country_code": "NG",
+      "state": "katsina",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/rr5lxbmw8dfvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "katsina_quran_fm_528327f9",
+      "name": "Quran Fm",
+      "country_code": "NG",
+      "state": "katsina",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/mzaqrapte5hvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "katsina_raypower106_c1369121",
+      "name": "Raypower106",
+      "country_code": "NG",
+      "state": "katsina",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/rnjkygwochgvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

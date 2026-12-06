@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "state": "kwara",
+  "stations": [
+    {
+      "id": "kwara_okin_105_7_6d9a7f33",
+      "name": "Okin 105.7",
+      "country_code": "NG",
+      "state": "kwara",
+      "type": "live",
+      "stream_url": "https://cast3.asurahosting.com/proxy/okin/okinfm",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "kwara_gerin_fm_95_5_e42f2837",
+      "name": "Gerin FM 95.5",
+      "country_code": "NG",
+      "state": "kwara",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/s52ufwun738uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "kwara_dankazeem_2e678c82",
+      "name": "Dankazeem",
+      "country_code": "NG",
+      "state": "kwara",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/bk28wpxc6zhvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "kwara_yusty_fm_ab757b4b",
+      "name": "Yusty Fm",
+      "country_code": "NG",
+      "state": "kwara",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/74cqr0qxwc9uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "kwara_newland_poly_acd20abd",
+      "name": "Newland Poly",
+      "country_code": "NG",
+      "state": "kwara",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/gpooza5hyhyvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

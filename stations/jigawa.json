@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "state": "jigawa",
+  "stations": [
+    {
+      "id": "jigawa_freedom_dutse_380f0aee",
+      "name": "Freedom Dutse",
+      "country_code": "NG",
+      "state": "jigawa",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/vprm5r7e9mzuv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "jigawa_liberty_fm_7cfd96be",
+      "name": "Liberty fm",
+      "country_code": "NG",
+      "state": "jigawa",
+      "type": "live",
+      "stream_url": "https://stream-63.zeno.fm/6adwuq9pxs8uv?zs=gtUQ6mGlRJK31BdqFqQjxQ",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "jigawa_wazobia_fm_0cac6368",
+      "name": "Wazobia fm",
+      "country_code": "NG",
+      "state": "jigawa",
+      "type": "live",
+      "stream_url": "https://wazobiafmabuja995-atunwadigital.streamguys1.com/wazobiafmabuja995?_=92328",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

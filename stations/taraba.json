@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "state": "taraba",
+  "stations": [
+    {
+      "id": "taraba_nig_info_82406ec7",
+      "name": "Nig info",
+      "country_code": "NG",
+      "state": "taraba",
+      "type": "live",
+      "stream_url": "https://nigeriainfofmabuja951-atunwadigital.streamguys1.com/nigeriainfofmabuja951",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "taraba_ncbn_ff0887dc",
+      "name": "NCBN",
+      "country_code": "NG",
+      "state": "taraba",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/1zur4ycs6x8uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "taraba_freedom_354ab2bf",
+      "name": "Freedom",
+      "country_code": "NG",
+      "state": "taraba",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/t8bhnmek8mzuv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "taraba_kakaki_75dbb33e",
+      "name": "Kakaki",
+      "country_code": "NG",
+      "state": "taraba",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/wazc4nb0trhvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

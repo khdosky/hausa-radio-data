@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "state": "kogi",
+  "stations": [
+    {
+      "id": "kogi_jatto_102_7_5b32053d",
+      "name": "Jatto 102.7",
+      "country_code": "NG",
+      "state": "kogi",
+      "type": "live",
+      "stream_url": "http://procyon.shoutca.st:8158/;stream.nsv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "kogi_igala_radio_32fd48cf",
+      "name": "Igala radio",
+      "country_code": "NG",
+      "state": "kogi",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/09h33xyxnm5tv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "kogi_ik_n_fm_fbbf978a",
+      "name": "Ikònó fm",
+      "country_code": "NG",
+      "state": "kogi",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/wbyz0cmekbrtv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

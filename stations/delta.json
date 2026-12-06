@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "state": "delta",
+  "stations": [
+    {
+      "id": "delta_crown_fm_7785c9b7",
+      "name": "Crown fm",
+      "country_code": "NG",
+      "state": "delta",
+      "type": "live",
+      "stream_url": "http://streaming.broadcastradio.com:10530/crownfmwarri",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "delta_soar_delta_039fe027",
+      "name": "SOAR Delta",
+      "country_code": "NG",
+      "state": "delta",
+      "type": "live",
+      "stream_url": "http://46.28.49.164:7096/live",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "delta_asking_06b41999",
+      "name": "Asking",
+      "country_code": "NG",
+      "state": "delta",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/8h1ry57542quv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

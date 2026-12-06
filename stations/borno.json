@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "state": "borno",
+  "stations": [
+    {
+      "id": "borno_borno_fm_91678af0",
+      "name": "Borno Fm",
+      "country_code": "NG",
+      "state": "borno",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/px5k346357zuv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "borno_cool_fm_80b9d009",
+      "name": "Cool fm",
+      "country_code": "NG",
+      "state": "borno",
+      "type": "live",
+      "stream_url": "https://coolfmkano969-atunwadigital.streamguys1.com/coolfmkano969",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "borno_gidauniya_d0f7fe6c",
+      "name": "Gidauniya",
+      "country_code": "NG",
+      "state": "borno",
+      "type": "live",
+      "stream_url": "https://stream-41.zeno.fm/kspbrriggkmuv?zs=AbdRR2sWSyOLfz2z3VzMGA",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "borno_amana_2c9cd88a",
+      "name": "Amana",
+      "country_code": "NG",
+      "state": "borno",
+      "type": "live",
+      "stream_url": "https://eu8.fastcast4u.com/proxy/amanafmgme?mp=/1",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

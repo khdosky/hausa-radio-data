@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "state": "edo",
+  "stations": [
+    {
+      "id": "edo_super_93_3_776da275",
+      "name": "Super 93.3",
+      "country_code": "NG",
+      "state": "edo",
+      "type": "live",
+      "stream_url": "https://radio.superfm963.com/proxy/superfmph2/stream",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "edo_divinevibez_e43e0d3d",
+      "name": "Divinevibez",
+      "country_code": "NG",
+      "state": "edo",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/aheqx07qc18uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "edo_osumare_fm_6f873d3c",
+      "name": "Osumare FM",
+      "country_code": "NG",
+      "state": "edo",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/c380brkz81zuv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "edo_inform_me_62042685",
+      "name": "Inform Me",
+      "country_code": "NG",
+      "state": "edo",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/ta1fke6sz1zuv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "edo_tmc_fm_bed33ac7",
+      "name": "TMC Fm",
+      "country_code": "NG",
+      "state": "edo",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/ywf2an9go2cvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "edo_oil_palm_2be21def",
+      "name": "OIL PALM",
+      "country_code": "NG",
+      "state": "edo",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/prvbntmflzhvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

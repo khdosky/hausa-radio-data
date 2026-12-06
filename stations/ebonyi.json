@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "state": "ebonyi",
+  "stations": [
+    {
+      "id": "ebonyi_dexterity_fm_ef86c791",
+      "name": "Dexterity fm",
+      "country_code": "NG",
+      "state": "ebonyi",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/rp7z5vzpyd0uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "ebonyi_salt_fm_9_d1ae9f3d",
+      "name": "Salt FM 9",
+      "country_code": "NG",
+      "state": "ebonyi",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/5zuk34hxhrhvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "ebonyi_watchman_fm_b0854d87",
+      "name": "Watchman FM",
+      "country_code": "NG",
+      "state": "ebonyi",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/8u45zdxrnd0uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "ebonyi_unity_fm_4b58328d",
+      "name": "Unity fm",
+      "country_code": "NG",
+      "state": "ebonyi",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/w0yws203ng0uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "state": "akwa-ibom",
+  "stations": [
+    {
+      "id": "akwa-ibom_akwa_ibom_90_5_cf301b02",
+      "name": "Akwa-ibom 90.5",
+      "country_code": "NG",
+      "state": "akwa-ibom",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/2ttc8yl6giztv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "akwa-ibom_comfort_95_1_a7a6b1c1",
+      "name": "Comfort 95.1",
+      "country_code": "NG",
+      "state": "akwa-ibom",
+      "type": "live",
+      "stream_url": "https://a3.asurahosting.com:7770/radio.mp3",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "akwa-ibom_obong_fm_9b166c82",
+      "name": "Obong Fm",
+      "country_code": "NG",
+      "state": "akwa-ibom",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/wpbe6f8q8bhvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "akwa-ibom_afrobeat_gspl_fa2d56b2",
+      "name": "Afrobeat Gspl",
+      "country_code": "NG",
+      "state": "akwa-ibom",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/vmekzyact2dvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

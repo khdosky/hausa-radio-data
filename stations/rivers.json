@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "state": "rivers",
+  "stations": [
+    {
+      "id": "rivers_nig_info_9465720d",
+      "name": "Nig info",
+      "country_code": "NG",
+      "state": "rivers",
+      "type": "live",
+      "stream_url": "https://nigeriainfofmph923-atunwadigital.streamguys1.com/nigeriainfofmph923",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "rivers_super_93_3_776da275",
+      "name": "Super 93.3",
+      "country_code": "NG",
+      "state": "rivers",
+      "type": "live",
+      "stream_url": "https://radio.superfm963.com/proxy/superfmph2/stream",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "rivers_family_84626f67",
+      "name": "Family ❤",
+      "country_code": "NG",
+      "state": "rivers",
+      "type": "live",
+      "stream_url": "https://stream13.shoutcastsolutions.com/proxy/phlovefm?mp=/stream.mp3",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "rivers_abeko_fm_d2b16d7b",
+      "name": "Abeko fm",
+      "country_code": "NG",
+      "state": "rivers",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/9tgeqcd6e8zuv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "rivers_zionhill_594d085d",
+      "name": "Zionhill",
+      "country_code": "NG",
+      "state": "rivers",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/mhh7nrqy2tzuv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "rivers_obradio_09328abc",
+      "name": "Obradio",
+      "country_code": "NG",
+      "state": "rivers",
+      "type": "live",
+      "stream_url": "https://radio.ifastekpanel.com:1325/stream",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "rivers_old_time_f_2216ba7b",
+      "name": "Old time F",
+      "country_code": "NG",
+      "state": "rivers",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/3q39f7wy2a0uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

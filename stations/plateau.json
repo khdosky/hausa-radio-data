@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "state": "plateau",
+  "stations": [
+    {
+      "id": "plateau_jay_101_9_a82f4e0d",
+      "name": "Jay 101.9",
+      "country_code": "NG",
+      "state": "plateau",
+      "type": "live",
+      "stream_url": "http://live2.rcast.net:8970/;stream.nsv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "plateau_christovibes_1b8a738a",
+      "name": "Christovibes",
+      "country_code": "NG",
+      "state": "plateau",
+      "type": "live",
+      "stream_url": "https://c14.radioboss.fm:8037/stream",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "plateau_rhythm_fm_f681636d",
+      "name": "rhythm fm",
+      "country_code": "NG",
+      "state": "plateau",
+      "type": "live",
+      "stream_url": "http://origin.atunwadigital.streamguys1.com/rhythmfmjos",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "plateau_champion_7a554118",
+      "name": "Champion",
+      "country_code": "NG",
+      "state": "plateau",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/tx4fu0qn11zuv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "plateau_gingerh_6270ab00",
+      "name": "Gingerh",
+      "country_code": "NG",
+      "state": "plateau",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/w9izpwb62v2vv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

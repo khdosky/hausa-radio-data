@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "state": "benue",
+  "stations": [
+    {
+      "id": "benue_asking_radio_06b41999",
+      "name": "ASking Radio",
+      "country_code": "NG",
+      "state": "benue",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/8h1ry57542quv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "benue_harvest_radio_e8b0aef6",
+      "name": "Harvest Radio",
+      "country_code": "NG",
+      "state": "benue",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/hkcqx4c5z98uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "benue_bsu_radio_0f79d12b",
+      "name": "BSU Radio",
+      "country_code": "NG",
+      "state": "benue",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/chziaqeubluuv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

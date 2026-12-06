@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "state": "gombe",
+  "stations": [
+    {
+      "id": "gombe_zamani_fm_aae58c63",
+      "name": "Zamani fm",
+      "country_code": "NG",
+      "state": "gombe",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/9h5uq9bmgg0uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "gombe_mailantarki_1130f79a",
+      "name": "Mailantarki",
+      "country_code": "NG",
+      "state": "gombe",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/trigwhjeh8cvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "gombe_nagari_fm_90104c1f",
+      "name": "Nagari fm",
+      "country_code": "NG",
+      "state": "gombe",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/1p9k47ksdg8uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "gombe_barewa_fm_ece89ea2",
+      "name": "Barewa fm",
+      "country_code": "NG",
+      "state": "gombe",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/0tka68c2138uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "gombe_amana_fm_2c9cd88a",
+      "name": "Amana fm",
+      "country_code": "NG",
+      "state": "gombe",
+      "type": "live",
+      "stream_url": "https://eu8.fastcast4u.com/proxy/amanafmgme?mp=/1",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "gombe_inuwa_fm_6c59eec3",
+      "name": "Inuwa fm",
+      "country_code": "NG",
+      "state": "gombe",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/xyb8zaf8tc9uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

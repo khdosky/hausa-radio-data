@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "state": "bayelsa",
+  "stations": [
+    {
+      "id": "bayelsa_peoples_93_1_fm_7a3a96b3",
+      "name": "Peoples 93.1 fm",
+      "country_code": "NG",
+      "state": "bayelsa",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/dpkwrpdhokzvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "bayelsa_brila_fm_ba271af0",
+      "name": "Brila fm",
+      "country_code": "NG",
+      "state": "bayelsa",
+      "type": "live",
+      "stream_url": "https://ice31.securenetsystems.net/BRILAMP3?playSessionID=917E2412-01EC-4A51-976FA667C1DA4FB0",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "bayelsa_creek_fm_7676400e",
+      "name": "Creek Fm",
+      "country_code": "NG",
+      "state": "bayelsa",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/8w8c3g4utratv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "bayelsa_raypower_102_5_4ec59cf5",
+      "name": "Raypower 102.5",
+      "country_code": "NG",
+      "state": "bayelsa",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/wbdoutobhsyuv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "bayelsa_glory_radio_0c3a860c",
+      "name": "Glory radio",
+      "country_code": "NG",
+      "state": "bayelsa",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/9larvc2gi5lvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

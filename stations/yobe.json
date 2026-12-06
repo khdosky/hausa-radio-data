@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "state": "yobe",
+  "stations": [
+    {
+      "id": "yobe_ybc_fm_159835e7",
+      "name": "YBC Fm",
+      "country_code": "NG",
+      "state": "yobe",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/7tc90dxx77zuv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "yobe_ni_ima_fm_1c539bb5",
+      "name": "Ni'ima fm",
+      "country_code": "NG",
+      "state": "yobe",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/zfcf7swg5nrvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "yobe_saheel_89_5_f9caae22",
+      "name": "Saheel 89.5",
+      "country_code": "NG",
+      "state": "yobe",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/284rfb1vsf9uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "yobe_sunshine_fm_44a33d44",
+      "name": "Sunshine fm",
+      "country_code": "NG",
+      "state": "yobe",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/cu2e39ra0chvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "state": "adamawa",
+  "stations": [
+    {
+      "id": "adamawa_nas_fm_yola_3faa4071",
+      "name": "Nas fm yola",
+      "country_code": "NG",
+      "state": "adamawa",
+      "type": "live",
+      "stream_url": "https://nasfm.radioca.st/stream",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "adamawa_sunnah_gm_yola_2c3545cc",
+      "name": "Sunnah gm yola",
+      "country_code": "NG",
+      "state": "adamawa",
+      "type": "live",
+      "stream_url": "https://sunnaradio.radioca.st/stream",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "adamawa_jalbu_fm_ac5ae04c",
+      "name": "Jalbu fm",
+      "country_code": "NG",
+      "state": "adamawa",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/z23gvma2708uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "adamawa_usaku_fm_f2b27d62",
+      "name": "Usaku fm",
+      "country_code": "NG",
+      "state": "adamawa",
+      "type": "live",
+      "stream_url": "https://eu8.fastcast4u.com/proxy/usakufm?mp=/1",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "adamawa_gabdos_7090fcd8",
+      "name": "Gabdos",
+      "country_code": "NG",
+      "state": "adamawa",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/lass4agtad4uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "adamawa_jgiyc_radio_07a29573",
+      "name": "Jgiyc Radio",
+      "country_code": "NG",
+      "state": "adamawa",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/atozraeju8hvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

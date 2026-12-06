@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "state": "kaduna",
+  "stations": [
+    {
+      "id": "kaduna_peoples_786841ba",
+      "name": "Peoples",
+      "country_code": "NG",
+      "state": "kaduna",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/ueu4g0rb37zuv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "kaduna_haske_fm_ed50bbb0",
+      "name": "Haske fm",
+      "country_code": "NG",
+      "state": "kaduna",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/s08xexpb7nhvv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "kaduna_tmmn_34e27177",
+      "name": "TMMN",
+      "country_code": "NG",
+      "state": "kaduna",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/u91kuskz81zuv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "kaduna_beacon_a9a11a50",
+      "name": "Beacon",
+      "country_code": "NG",
+      "state": "kaduna",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/n5c8anyn7k8uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "kaduna_robin_fm_b852d29c",
+      "name": "Robin FM",
+      "country_code": "NG",
+      "state": "kaduna",
+      "type": "live",
+      "stream_url": "https://streamingv2.shoutcast.com/robin-fm",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}

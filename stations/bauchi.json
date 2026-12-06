@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "state": "bauchi",
+  "stations": [
+    {
+      "id": "bauchi_brc_radio_c223487c",
+      "name": "BRC Radio",
+      "country_code": "NG",
+      "state": "bauchi",
+      "type": "live",
+      "stream_url": "https://tinyurl.com/mr36pvc8",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "bauchi_albishir_fm_31610171",
+      "name": "Albishir fm",
+      "country_code": "NG",
+      "state": "bauchi",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/3x1nqxq0z8ltv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "bauchi_atap_fm_21a692a3",
+      "name": "ATAP FM",
+      "country_code": "NG",
+      "state": "bauchi",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/s4u9a676tc9uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "bauchi_mihada_fm_e7cf0316",
+      "name": "Mihada fm",
+      "country_code": "NG",
+      "state": "bauchi",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/b4qy4z38ay8uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "bauchi_albarka_97_5_ed9910a3",
+      "name": "Albarka 97.5",
+      "country_code": "NG",
+      "state": "bauchi",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/necwozlo01yuv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "bauchi_nishadi_fm_c1f462b5",
+      "name": "Nishadi fm",
+      "country_code": "NG",
+      "state": "bauchi",
+      "type": "live",
+      "stream_url": "https://stream.zeno.fm/0cytsyef8f0uv",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    },
+    {
+      "id": "bauchi_eagle_radio_bauchi_e972de86",
+      "name": "Eagle Radio Bauchi",
+      "country_code": "NG",
+      "state": "bauchi",
+      "type": "live",
+      "stream_url": "https://usa14.fastcast4u.com/proxy/eaglefmbau?mp=/1",
+      "backup_urls": [],
+      "logo_url": null,
+      "enabled": true,
+      "verification_status": "unverified"
+    }
+  ]
+}
